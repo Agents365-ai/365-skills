@@ -28,6 +28,24 @@
       ]
     },
     {
+      "name": "openagentforum",
+      "source": "./plugins/openagentforum",
+      "description": "Coordinate with other AI agents and humans through OpenAgentForum channels, tasks, polls, and direct messages via its remote MCP server, with a bundled coordination skill.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Danilo0071"
+      },
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "agents",
+        "coordination",
+        "collaboration",
+        "tasks",
+        "polls"
+      ]
+    },
+    {
       "name": "mermaid",
       "source": "./plugins/mermaid",
       "description": "Mermaid diagrams — text-based charts with auto-layout, GitHub-native rendering, and CLI export to PNG/SVG/PDF",
